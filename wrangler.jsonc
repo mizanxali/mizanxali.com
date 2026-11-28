@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mizanxali-com",
+  "compatibility_date": "2026-11-28",
+  "assets": {
+    "directory": "./dist"
+  },
+  "routes": [
+    { "pattern": "mizanxali.com", "custom_domain": true },
+    { "pattern": "www.mizanxali.com", "custom_domain": true }
+  ]
+}
