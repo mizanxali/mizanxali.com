@@ -59,4 +59,8 @@ export const techMeta: Record<string, TechMeta> = {
   "0G": { fallback: "0G" },
   "World ID": { fallback: "WD" },
   ENS: { slug: "ens" },
+  Python: { slug: "python" },
+  MLX: { fallback: "MX" },
+  Qwen: { slug: "qwen" },
+  "Hugging Face": { slug: "huggingface" },
 };

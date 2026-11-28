@@ -44,6 +44,17 @@ export const personalProjects: Project[] = [
     tech: ["React Native", "Offline Protocol", "Bluetooth", "Claude API", "CF Workers", "Base"],
   },
   {
+    name: "Drake or AI",
+    description:
+      "Guessing game - is that bar a real Drake lyric or written by a Qwen3.5-9B LoRA fine-tuned on his whole catalogue?",
+    image: "/drake-or-ai.webp",
+    links: [
+      { label: "Live Site", url: "https://drake-or-ai.mizanxali.workers.dev" },
+      { label: "GitHub", url: "https://github.com/mizanxali/drake-or-ai" },
+    ],
+    tech: ["Next.js", "Tailwind", "Python", "MLX", "Qwen", "Hugging Face", "CF Workers"],
+  },
+  {
     name: "Sex and the City",
     description:
       "Comedy dating sim grounded in real survey data - make a character, drop them into a town of 1,000 personas, and watch their month play out",
